@@ -12,6 +12,7 @@ MARCA = '''<svg viewBox="0 0 400 276" role="img" aria-label="Azevedo Chocolates,
 FAV = '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M14 22 H34 Q50 8 66 22 H86 Q94 22 94 30 V72 Q94 80 86 80 H68 Q50 94 32 80 H14 Q6 80 6 72 V30 Q6 22 14 22 Z" fill="#F4F0E8" stroke="#5C3717" stroke-width="6"/><path d="M33 68 L50 30 L67 68 M39 56 H61" fill="none" stroke="#5C3717" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></svg>'
 
 I = {
+ "SIMBOLOS": (HERE / "simbolos.svgfrag").read_text(encoding="utf-8"),
  "MARCA": MARCA,
  "WA": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.1-.3.3-.1.6.7 1.1 1.5 1.8 2.6 2.4.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.3.1.8-.1 1.4z"/></svg>',
  "PIN": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>',
