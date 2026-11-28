@@ -414,7 +414,7 @@ footer a{color:#F3E9DA}
  .previa{position:relative;top:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
  .pv-preco{display:none}
  .total{position:sticky;bottom:12px}
- .previa .arco{aspect-ratio:auto;min-height:260px}
+ .previa .arco{height:auto;width:100%;aspect-ratio:auto;min-height:260px}
  .tamanho{flex-direction:column;align-items:flex-start;justify-content:center}
  .doces{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
  .doce:last-child{grid-column:1/-1}
@@ -451,7 +451,7 @@ footer a{color:#F3E9DA}
  .palco .canto.a{left:-18px}.palco .canto.b{right:-18px}
  .tira button{flex-basis:80px}.tira .arco{height:100px}
  .previa{grid-template-columns:minmax(0,1fr)}
- .previa .arco{aspect-ratio:4/3.6;min-height:0}
+ .previa .arco{aspect-ratio:4/3.6;min-height:0;height:auto;width:100%}
  .tamanho{flex-direction:row}
  .tamanho svg{width:96px;height:96px}
  .estilos{grid-template-columns:minmax(0,1fr)}
@@ -873,7 +873,7 @@ var GERAL="Hi Azevedo Chocolates! I saw your website and I'd like to ask about a
 $$("[data-wa]").forEach(function(a){a.href=wa(GERAL);a.target="_blank";a.rel="noopener"});
 var IMG={"bolo-morangos":[1200,1500],"bolo-1-mes":[1200,1500],"bolo-azul":[1200,1500],"bolo-coracao":[1200,1500],"bolo-formatura":[1200,1500],"bolo-bodas":[1200,1200],"bolo-rosa-lacos":[1200,1500],"naked-cake":[900,1200],"bolo-1992":[900,1200],"caixa-love":[900,1040],"caixa-festa":[900,1200]};
 function trocaImg(img,nome,alt){var d=IMG[nome]||[1200,1500];if(img.getAttribute("src")==="img/"+nome+".jpg")return;if(reduz){img.src="img/"+nome+".jpg";img.alt=alt||"";return}
- var pre=new Image();pre.src="img/"+nome+".jpg";img.classList.add("sai");var feito=false;function vai(){if(feito)return;feito=true;setTimeout(function(){img.src=pre.src;img.width=d[0];img.height=d[1];img.alt=alt||"";img.classList.remove("sai")},220)}if(pre.decode){pre.decode().then(vai,vai)}else{pre.onload=vai}setTimeout(vai,900)}
+ var tok=(img._tok||0)+1;img._tok=tok;var pre=new Image();pre.src="img/"+nome+".jpg";img.classList.add("sai");var feito=false;function vai(){if(feito||img._tok!==tok)return;feito=true;setTimeout(function(){if(img._tok!==tok)return;img.src=pre.src;img.width=d[0];img.height=d[1];img.alt=alt||"";img.classList.remove("sai")},220)}if(pre.decode){pre.decode().then(vai,vai)}else{pre.onload=vai}setTimeout(vai,900)}
 
 /* topo + menu */
 var topo=$("#topo"),hamb=$("#hamb"),nav=$("#nav");
